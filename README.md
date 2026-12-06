@@ -2,6 +2,10 @@
 
 A **Catppuccin Mocha** theme for the [Ly](https://github.com/fairyglade/ly) TUI display manager, with a calm, full-screen animated rain background.
 
+<p align="center">
+  <img src="assets/preview.gif" alt="ly-rain preview" width="800">
+</p>
+
 - Catppuccin Mocha palette (truecolor) for the Ly UI and the Linux console
 - Deterministic rain animation (`.dur`) that fills the whole TTY
 - A quiet zone around the login box, with small splashes on the floor / box edge
